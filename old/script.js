@@ -21,5 +21,5 @@ function preview(number)
 	element.addEventListener('mouseout', () => 
 	{
 		document.getElementById("image-" + number).src = "../assets/images/image-" + number + ".jpg";
-	});
+	}, { once: true });
 }
