@@ -8,7 +8,7 @@ function preview(number)
 	element.addEventListener('mouseout', () => 
 	{
   		consitstent = false;
-	});
+	}, { once: true });
 
 	setTimeout(() => 
 	{
