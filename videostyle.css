@@ -55,7 +55,7 @@ video{
 	display: inline;
 	margin: 0px;
 	padding: 0px;
-	color: blue;
+	color: #0000ff;
 	text-decoration: underline;
 }
 
@@ -63,13 +63,13 @@ video{
 {
 	.about a:hover 
 	{
-		color: red;
+		color: #ff0000;
 		transition: transform 0.075s ease, color 0.075s ease;
 	}
 
 	.about a:active 
 	{
-		color: red;
+		color: #ff0000;
 		transition: transform 0.025s ease, color 0.025s ease;
 	}
 }
@@ -78,7 +78,7 @@ video{
 {
 	.about a:active 
 	{
-		color: red;
+		color: #ff0000;
 		transition: transform 0.025s ease, color 0.025s ease;
 	}
 }
