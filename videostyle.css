@@ -51,6 +51,12 @@ video{
 	word-break: break-word;
 }
 
+.about a{
+	display: inline;
+	margin: 0px;
+	padding: 0px;
+}
+
 .date{
 	font-weight: bold;
 	margin-top: var(--sizer);
@@ -101,4 +107,18 @@ footer nav ul{
 	body{
 		box-sizing: border-box;
 	}
+}
+
+
+pre{
+  font-family: serif;
+  font-size: 1rem;
+  margin: 0px;
+  padding: 0px;
+  background: transparent;
+  color: inherit;
+  border: 0px;
+  border-radius: 0px;
+  overflow: visible;
+  white-space: normal;
 }
