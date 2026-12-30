@@ -89,7 +89,7 @@ header a{
   transition: transform 0.025s ease;
 }
 
-@media (hover: hover)
+/*@media (hover: hover)
 {
   header a:hover{
     transform: scale(1.04);
@@ -108,7 +108,7 @@ header a{
       transform: scale(1.04);
       transition: transform 0.025s ease;
     }
-}
+}*/
 
 #logo{
     white-space: nowrap;
