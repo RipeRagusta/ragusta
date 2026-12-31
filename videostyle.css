@@ -63,13 +63,13 @@ video{
 {
 	.about a:hover 
 	{
-		color: #ff0000;
+		color: #ee0000;
 		transition: transform 0.075s ease, color 0.075s ease;
 	}
 
 	.about a:active 
 	{
-		color: #ff0000;
+		color: #ee0000;
 		transition: transform 0.025s ease, color 0.025s ease;
 	}
 }
@@ -78,7 +78,7 @@ video{
 {
 	.about a:active 
 	{
-		color: #ff0000;
+		color: #ee0000;
 		transition: transform 0.025s ease, color 0.025s ease;
 	}
 }
